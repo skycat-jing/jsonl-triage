@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jsonl-triage"
+version = "0.1.0"
+description = "Sort and filter JSONL operational events into a UTC CSV timeline"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Open Source Contributors"}]
+
+[project.scripts]
+jsonl-triage = "jsonl_triage:main"
+
+[tool.setuptools]
+py-modules = ["jsonl_triage"]
